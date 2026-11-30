@@ -3,7 +3,7 @@
   "name": "agentsec-marketplace",
   "owner": {
     "name": "Mend AI",
-    "email": "support@mend.ai"
+    "email": "support@mend.io"
   },
   "metadata": {
     "description": "Layer-3 runtime telemetry hooks for Claude Code, Cursor, and Codex."

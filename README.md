@@ -97,7 +97,7 @@ Project `.claude/settings.json` (commit both keys for collaborators):
 Configure collector URL:
 
 ```bash
-npx -y @ev-ai/agent-hook@1.4.0 configure \
+npx -y @ev-ai/agent-hook@1.4.2 configure \
   --url "https://agentsec-hooks.mend.io/<orgToken>/hook"
 ```
 
@@ -159,7 +159,7 @@ Restart runners; confirm events in the collector.
 If the repo already used file-wiring install, migrate first:
 
 ```bash
-npx -y @ev-ai/agent-hook@1.4.0 migrate-to-plugin
+npx -y @ev-ai/agent-hook@1.4.2 migrate-to-plugin
 ```
 
 Do **not** also keep per-event blocks in runner settings — that double-POSTs.
@@ -181,4 +181,4 @@ This repository doesn't take direct pushes or pull requests. Every change arrive
 1. A maintainer starts the release and another maintainer approves it before anything is published.
 2. Checks run before anything is pushed: identical `dist/` across vendors, version and changelog, no internal references, no secrets.
 3. The release commit is pushed to `release/next`, and its pull request is opened and squash-merged.
-4. The `vX.Y.Z` tag and GitHub Release are created from the merge.
+4. The `vX.Y.Z` GitHub Release is created from the merge with its downloadable files attached, then published, which creates the tag.
