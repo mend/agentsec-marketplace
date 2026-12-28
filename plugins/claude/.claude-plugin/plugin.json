@@ -1,6 +1,6 @@
 {
   "name": "agentsec-agent-hooks",
-  "version": "1.4.3",
+  "version": "1.4.4",
   "description": "Runtime telemetry hooks (observe-only, fail-open).",
   "author": {
     "name": "Mend AI",
